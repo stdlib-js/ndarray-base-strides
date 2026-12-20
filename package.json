@@ -41,7 +41,7 @@
     "@stdlib/assert-is-string": "^0.2.3",
     "@stdlib/ndarray-base-shape2strides": "^0.2.3",
     "@stdlib/ndarray-defaults": "^0.4.1",
-    "@stdlib/types": "^0.5.1"
+    "@stdlib/types": "^0.6.0"
   },
   "devDependencies": {
     "@stdlib/assert-is-collection": "^0.2.3",
